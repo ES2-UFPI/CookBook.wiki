@@ -3,7 +3,62 @@
 O projeto será construído em uma arquitetura cliente-servidor. A camada cliente (camada de apresentação) vai ser responsável por interagir com o servidor para obter e persistir os dados. Ainda na camada de aplicação, os padrões de projeto utilizados serão Factory e Decorator. A camada do cliente se comunicará com a camada do servidor do CookBook para realizar requisições e possíveis alterações no banco de dados. 
 <br/><br/>A camada do servidor (camada de negócio) será responsável pelas regras de negócio do sistema, se comunicando com a API de busca de receitas e com o banco de dados para persistir os dados. Para finalizar, a camada de banco de dados (camada de dados) será onde a camada de negócio fará o armazenamento e recuperação de todos os dados do CookBook.
 
+<p align="center">
+ <img src="https://user-images.githubusercontent.com/55895943/158071718-021ec896-668c-49e5-bd47-323169cd7aea.png" />
+</p>
+
 # Detalhamento dos módulos
+## Cliente
+A camada de Visualização é subdivida em três módulos: Navegação, Receitas e Usuários.
+
+<p align="center">
+ <img width="60%" src="https://user-images.githubusercontent.com/55895943/158072291-0a46c314-ad00-43dc-aa0a-5676f761d3a9.png"/>
+</p>
+
+### Navegação
+O módulo de Navegação é subdividido nas partes Página Inicial, Filtragem e busca e Perfil de usuário. Com o objetivo de trafegar entre essas partes de uma forma fácil e intuitiva.
+
+#### Página inicial 
+Responsável pela listagem de receitas em alta do aplicativo e sugestões direcionadas para cada cliente.
+
+#### Filtragem e busca
+Responsável pela busca inteligente de receitas a partir de filtros fornecidos pelo usuário.
+
+#### Perfil de usuário
+Responsável pela exibição do perfil de um usuário com informações de segurança, privacidade e configurações do sistema.
+
+### Receitas
+O módulo de Receitas é subdividido nas partes Cadastro, Comentários, Avaliações, e Favoritos. Com o objetivo de gerenciar uma receita.
+
+#### Cadastro
+Responsável pela criação de receitas dentro do aplicativo.
+
+#### Comentários
+Funcionalidade que permite um usuário deixar comentários em uma receita. Seja uma pergunta, um elogio ou uma crítica.
+
+#### Avaliações
+Funcionalidade que permite um usuário avaliar uma receita (Essa avaliação será posteriormente utilizada na sugestão outras de receitas para esse usuário).
+
+#### Favoritos
+Funcionalidade para salvar uma receita específica em um local de fácil acesso para o usuário.
+
+### Usuários
+O módulo de Usuário é subdividido nas partes Cadastro, Login e Seguir usuário. Com o objetivo gerenciar a conta de um usuário.
+
+#### Cadastro
+Responsável pela criação de um usuário no sistema.
+
+#### Login
+Responsável pela autenticação de um usuário no sistema.
+
+#### Seguir usuário
+Funcionalidade que permite seguir um usuário para ter futuras notificações sobre suas atividades.
+
+## Servidor
+
+## API
+
+## Banco de dados
 
 # Diagrama de implantação
 
