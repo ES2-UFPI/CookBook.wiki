@@ -66,7 +66,18 @@ Funcionalidade que permite seguir um usuário para ter futuras notificações so
 </p>
 
 - O Cliente (Aplicação Mobile) se comunicará com o servidor (REST API) através de requisições HTTP. 
-- O servidor irá comunicar-se com o banco de dados por meio de queries NOSQL, salvando e recuperando dados. 
+- O servidor irá comunicar-se com o banco de dados por meio de queries NoSQL, salvando e recuperando dados. 
 - A camada de Inteligência Artificial do CookBook dará suporte ao servidor para proporcionar uma experiência personalizada para cada usuário do sistema.
 
 # Definição Tecnológica
+|        Escopo           |  Tecnologia  |    Linguagem    |
+|        :---:            |    :---:     |      :---:      |
+| Cliente                 | React Native | Typescript      |
+| Servidor                | Express      | Typescript      |
+| Banco de dados          | MongoDB      | NoSQL           |
+| Inteligência Artificial | Brain.js     | Javascript      |
+
+Ferramentas adicionais para desenvolvimento:
+- Visual Studio Code: Editor de código fonte;
+- Git/Github: Versionamento de código;
+- Heroku: Hospedagem da aplicação na nuvem.
