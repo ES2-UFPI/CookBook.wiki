@@ -27,6 +27,7 @@ Responsável pela busca inteligente de receitas a partir de filtros fornecidos p
 #### Perfil de usuário
 Responsável pela exibição do perfil de um usuário com informações de segurança, privacidade e configurações do sistema.
 
+<br/><br/>
 ### Receitas
 O módulo de Receitas é subdividido nas partes Cadastro, Comentários, Avaliações, e Favoritos. Com o objetivo de gerenciar uma receita.
 
@@ -42,6 +43,7 @@ Funcionalidade que permite um usuário avaliar uma receita (Essa avaliação ser
 #### Favoritos
 Funcionalidade para salvar uma receita específica em um local de fácil acesso para o usuário.
 
+<br/><br/>
 ### Usuários
 O módulo de Usuário é subdividido nas partes Cadastro, Login e Seguir usuário. Com o objetivo gerenciar a conta de um usuário.
 
@@ -53,7 +55,7 @@ Responsável pela autenticação de um usuário no sistema.
 
 #### Seguir usuário
 Funcionalidade que permite seguir um usuário para ter futuras notificações sobre suas atividades.
-
+<br/>
 ## Servidor
 
 ## API
