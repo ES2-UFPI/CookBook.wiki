@@ -60,6 +60,13 @@ Funcionalidade que permite seguir um usuário para ter futuras notificações so
 
 ## Banco de dados
 
-# Diagrama de implantação
+# Diagrama de Implantação
+<p align="center">
+ <img width="60%" src="https://user-images.githubusercontent.com/52969347/158873080-2a9ae2e0-a86e-482e-bf11-bdf544496f25.png"/>
+</p>
+
+- O Cliente (Aplicação Mobile) se comunicará com o servidor (REST API) através de requisições HTTP. 
+- O servidor irá comunicar-se com o banco de dados por meio de queries NOSQL, salvando e recuperando dados. 
+- A camada de Inteligência Artificial do CookBook dará suporte ao servidor para proporcionar uma experiência personalizada para cada usuário do sistema.
 
 # Definição Tecnológica
