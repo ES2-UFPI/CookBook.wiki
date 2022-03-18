@@ -4,7 +4,7 @@ O projeto será construído em uma arquitetura cliente-servidor. A camada client
 <br/><br/>A camada do servidor (camada de negócio) será responsável pelas regras de negócio do sistema, se comunicando com a API de busca de receitas e com o banco de dados para persistir os dados. Para finalizar, a camada de banco de dados (camada de dados) será onde a camada de negócio fará o armazenamento e recuperação de todos os dados do CookBook.
 
 <p align="center">
- <img src="https://user-images.githubusercontent.com/55895943/158071718-021ec896-668c-49e5-bd47-323169cd7aea.png" />
+ <img src="https://user-images.githubusercontent.com/55895943/158912813-74b15260-cf88-4c9f-9280-6101437942a1.png" />
 </p>
 
 # Detalhamento dos módulos
@@ -57,10 +57,10 @@ Responsável pela autenticação de um usuário no sistema.
 Funcionalidade que permite seguir um usuário para ter futuras notificações sobre suas atividades.
 <br/>
 ## Servidor
-
-## API
+RestAPI responsável por lidar com toda a regra de negócio da aplicação e fazer o gerenciamento no banco de dados. Como por exemplo lidar com a busca direcionada para cada usuário (busca inteligente com sugestões baseadas nas avaliações do usuário).
 
 ## Banco de dados
+Serviço para salvar todos os dados modelados pelo servidor em meio persistente e na nuvem, para a possibilidade de interação de qualquer lugar com acesso à internet. Será utilizado o MongoDB, um banco de dados não relacional que permite uma mobilidade maior no armazenamento e facilidade na integração, além disso, o seu provedor oficial entrega um serviço de nuvem de fácil uso e conexão com a linguagem Javascript.
 
 # Diagrama de Implantação
 <p align="center">
@@ -77,7 +77,7 @@ Funcionalidade que permite seguir um usuário para ter futuras notificações so
 | Cliente                 | React Native | Typescript      |
 | Servidor                | Express      | Typescript      |
 | Banco de dados          | MongoDB      | NoSQL           |
-| Inteligência Artificial | Brain.js     | Javascript      |
+| Inteligência Artificial | Brain.js     | Typescript      |
 
 Ferramentas adicionais para desenvolvimento:
 - Visual Studio Code: Editor de código fonte;
