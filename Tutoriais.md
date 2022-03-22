@@ -31,3 +31,4 @@
 # Persistência de dados
 
 # Utlização da biblioteca Brain.js
+- [Tutorial - Utilizando a tecnologia Brain.JS](https://youtu.be/DgimybiFcQE)
