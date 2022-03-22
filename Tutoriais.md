@@ -36,21 +36,21 @@
 <br/>
 <br/>
 
-- [Tutorial - Iniciar uma aplicação React Native utilizando o Expo, Por Krisna Calixto](https://www.youtube.com/watch?v=09VfTd2mV4Y)
+- [Tutorial - Iniciar uma aplicação React Native utilizando o Expo](https://www.youtube.com/watch?v=09VfTd2mV4Y), por Krisna Calixto
 
 # Criando telas com React Native
 <img src="https://user-images.githubusercontent.com/55895943/159395953-5d2e2000-7506-4117-a855-cfc6ecb03dec.png" width="300">
 <br/>
 <br/>
 
-- [Tutorial - Criando telas com React Native, Por Vitor Rafael](https://www.youtube.com/watch?v=kZELkHxz3iM)
+- [Tutorial - Criando telas com React Native](https://www.youtube.com/watch?v=kZELkHxz3iM), por Vitor Rafael
 
 # Utilização de rotas com Express.js
 <img src="https://user-images.githubusercontent.com/52969347/159401203-a9b2467c-6566-4b3e-8a1d-8af899d3418b.png" width="300">
 <br/>
 <br/>
 
-- [Tutorial - Utilização de rotas com Express.js, Por Pedro Neto](https://youtu.be/d7c05zuD3fw)
+- [Tutorial - Utilização de rotas com Express.js](https://youtu.be/d7c05zuD3fw), por Pedro Neto
 
 # Persistência de dados
 <img src="https://user-images.githubusercontent.com/52969347/159394986-82ce2c01-d3cd-4b78-b6fb-0604ca36bf14.png" width="300">
@@ -65,4 +65,4 @@ Para um tutorial de configuração da tecnologia e exemplos iniciais clique em: 
 <br/>
 <br/>
 
-- [Tutorial - Utilizando a tecnologia Brain.JS, Por Gabriel Moreira](https://youtu.be/DgimybiFcQE)
+- [Tutorial - Utilizando a tecnologia Brain.JS](https://youtu.be/DgimybiFcQE), por Gabriel Moreira
