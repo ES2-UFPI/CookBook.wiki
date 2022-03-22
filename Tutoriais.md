@@ -34,6 +34,11 @@
 # Como iniciar uma aplicação React Native
 
 # Criando telas com React Native
+<img src="https://user-images.githubusercontent.com/55895943/159395953-5d2e2000-7506-4117-a855-cfc6ecb03dec.png" width="300">
+<br/>
+<br/>
+
+- [Tutorial - Customizando uma tela com React Native](https://www.youtube.com/watch?v=kZELkHxz3iM)
 
 # Utilização de rotas com Express.js
 
@@ -42,7 +47,8 @@
 <br/>
 <br/>
 
-- O MongoDB é um software de banco de dados orientado a documentos livre, de código aberto e multiplataforma. Classificado como um programa de banco de dados NoSQL, o MongoDB usa documentos semelhantes a JSON com esquemas. Para um tutorial de configuração da tecnologia e exemplos iniciais clique em: [MongoDB](https://docs.mongodb.com/manual/tutorial/getting-started/)
+- O MongoDB é um software de banco de dados orientado a documentos livre, de código aberto e multiplataforma. Classificado como um programa de banco de dados NoSQL, o MongoDB usa documentos semelhantes a JSON com esquemas. <br/>
+Para um tutorial de configuração da tecnologia e exemplos iniciais clique em: [MongoDB](https://docs.mongodb.com/manual/tutorial/getting-started/)
 
 # Utilização da biblioteca Brain.js
 <img src="https://user-images.githubusercontent.com/52969347/159395465-a46fc963-69d9-4db1-adb4-5bc44aee5437.png" width="300">
