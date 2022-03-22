@@ -31,14 +31,19 @@
 
 - O Insomnia é uma ferramenta que facilitará o teste de APIs REST, sua instalação e exemplo de utilização podem ser vistos neste [link](https://hcode.com.br/blog/usando-insomnia-para-testar-as-requisicoes-de-nossas-apis).
 
-# Como iniciar uma aplicação React Native
+# Iniciar uma aplicação React Native utilizando o Expo
+<img src="https://user-images.githubusercontent.com/52969347/159400284-edc39e9f-0c02-439d-ad9f-a2ac81ffbb71.png" width="300">
+<br/>
+<br/>
+
+- [Tutorial - Iniciar uma aplicação React Native utilizando o Expo](https://www.youtube.com/watch?v=09VfTd2mV4Y)
 
 # Criando telas com React Native
 <img src="https://user-images.githubusercontent.com/55895943/159395953-5d2e2000-7506-4117-a855-cfc6ecb03dec.png" width="300">
 <br/>
 <br/>
 
-- [Tutorial - Customizando uma tela com React Native](https://www.youtube.com/watch?v=kZELkHxz3iM)
+- [Tutorial - Criando telas com React Native](https://www.youtube.com/watch?v=kZELkHxz3iM)
 
 # Utilização de rotas com Express.js
 
