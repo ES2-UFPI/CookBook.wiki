@@ -38,6 +38,15 @@
 # Utilização de rotas com Express.js
 
 # Persistência de dados
+<img src="https://user-images.githubusercontent.com/52969347/159394986-82ce2c01-d3cd-4b78-b6fb-0604ca36bf14.png" width="300">
+<br/>
+<br/>
 
-# Utlização da biblioteca Brain.js
+- O MongoDB é um software de banco de dados orientado a documentos livre, de código aberto e multiplataforma. Classificado como um programa de banco de dados NoSQL, o MongoDB usa documentos semelhantes a JSON com esquemas. Para um tutorial de configuração da tecnologia e exemplos iniciais clique em: [MongoDB](https://docs.mongodb.com/manual/tutorial/getting-started/)
+
+# Utilização da biblioteca Brain.js
+<img src="https://user-images.githubusercontent.com/52969347/159395465-a46fc963-69d9-4db1-adb4-5bc44aee5437.png" width="300">
+<br/>
+<br/>
+
 - [Tutorial - Utilizando a tecnologia Brain.JS](https://youtu.be/DgimybiFcQE)
