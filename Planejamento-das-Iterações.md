@@ -29,11 +29,14 @@
 
 ## História planejada para o Sprint
 
-| Backlog Item | Atividades | Issues | Responsável | Finalizada |
-| ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
-| PB-11	Design UI | - | - | [Pedro Gonçalves](https://github.com/pedronetopgn) | - |
-| PB-12	Preparar Backend | - | - | [Pedro Gonçalves](https://github.com/pedronetopgn) | - |
-| PB-13	Preparar Frontend | - | - | [Pedro Gonçalves](https://github.com/pedronetopgn) | - |
+| Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada |
+| ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+| PB-11	Design UI | Realizar a prototipagem do design de interface | - | 5 | [Vitor Rafael](https://github.com/Mrpinabutter), [Krisna Calixto](https://github.com/kr1sna)  | - |
+| PB-12	Preparar Backend | Preparar ambiente de desenvolvimento Backend | - | 3 | [Gabriel Menezes](https://github.com/gmoreiraa)   | - |
+| PB-13	Preparar Frontend | Preparar ambiente de desenvolvimento Frontend. | - | 3 | [Pedro Gonçalves](https://github.com/pedronetopgn) | - |
+| PB-10	Login | Criar tela de login e realizar a autenticação do usuário. | - | 5 | | - |
+| PB-09	Cadastro | Criar tela de cadastro e realizar o cadastro do usuário visitante. | - | 5 |  | - |
+| PB-01	Gestão de Receitas | Implementar funcionalidade de Criar, alterar e remover receitas no banco de receitas do aplicativo. | - | 20 |  | - |
 
 ## Avaliação do desempenho
 
