@@ -67,9 +67,11 @@
 ## Sprint Retrospective
 
 ### Problemas
- - Má gestão do tempo de desenvolvimento por parte do time com relação às atividades existentes
- - Má distribuição das issues no planejamento da Sprint
+ - Má gestão do tempo de desenvolvimento por parte do time com relação às atividades existentes;
+ - Má distribuição das issues no planejamento da Sprint.
 
 ### Ações
-
+- Estruturar melhor o planejamento da Iteração;
+- Separar melhor as issues e estimativa de pontos;
+- Organizar mais momentos de pair programming durante a sprint para evitar impedimentos.
 
