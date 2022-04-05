@@ -41,11 +41,11 @@
 ## Avaliação do desempenho
 
 | Membro | Desempenho | Avaliação |
-| ------------------- | ------------------- | ------------------- |
-| [Gabriel Menezes](https://github.com/gmoreiraa) | Em andamento | Em andamento |
-| [Krisna Calixto](https://github.com/kr1sna) | Em andamento | Em andamento |
-| [Pedro Gonçalves](https://github.com/pedronetopgn) | Em andamento | Em andamento |
-| [Vitor Rafael](https://github.com/Mrpinabutter) | Em andamento | Em andamento |
+| ------------------- | :-------------------: | ------------------- |
+| [Gabriel Menezes](https://github.com/gmoreiraa) | 1 | Participou ativamente do desenvolvimento |
+| [Krisna Calixto](https://github.com/kr1sna) | 1 | Participou ativamente do desenvolvimento |
+| [Pedro Gonçalves](https://github.com/pedronetopgn) | 1 | Participou ativamente do desenvolvimento |
+| [Vitor Rafael](https://github.com/Mrpinabutter) | 1 | Participou ativamente do desenvolvimento |
 
 ## Sprint Review
 
@@ -58,14 +58,18 @@
  - PB-13 Preparar Frontend
 
 ### Implementado
- - ...
+ - PB-09 Cadastro - Tela de Cadastro
+ - PB-10 Login - Tela de Login
+ - PB-12 Preparar Backend - Configuração do Backend
+ - PB-13 Preparar Frontend - Configuração do Frontend
+ - PB-11 Design UI da tela de login e cadastro
 
 ## Sprint Retrospective
 
 ### Problemas
- - ...
+ - Má gestão do tempo de desenvolvimento por parte do time com relação às atividades existentes
+ - Má distribuição das issues no planejamento da Sprint
 
 ### Ações
- - ...
 
 
