@@ -4,7 +4,8 @@
 
 | Data  |  Versão | Descrição | Ator |
 | ------------------- | ------------------- | ------------------- | ------------------- |
-| 24/03/2022 | 0.1 | Sprint 1 | [Pedro Gonçalves](https://github.com/pedronetopgn) |
+| 24/03/2022 | 0.1 | Sprint 1 Planejamento | [Pedro Gonçalves](https://github.com/pedronetopgn) |
+| 13/04/2022 | 0.2 | Sprint 2 Planejamento | [Vitor Rafael](https://github.com/Mrpinabutter) |
 
 # 1ª Iteração 
 
@@ -74,4 +75,62 @@
 - Estruturar melhor o planejamento da Iteração;
 - Separar melhor as issues e estimativa de pontos;
 - Organizar mais momentos de pair programming durante a sprint para evitar impedimentos.
+
+# 2ª Iteração 
+
+## Informações do Sprint
+
+| Descrição | Valor |
+| ------------------- | ------------------- |
+| Data de Início | 14/04/2022 |
+| Data de Término | 03/05/2022 |
+| Total de Pontos | 85 |
+| Duração | 19 dias |
+| Líder | [Vitor Rafael](https://github.com/Mrpinabutter) |
+
+## Papéis
+
+| Papel | Nome |
+| ------------------- | ------------------- |
+| Desenvolvedor e Avaliador | [Gabriel Menezes](https://github.com/gmoreiraa) |
+| Desenvolvedor e Avaliador | [Krisna Calixto](https://github.com/kr1sna) |
+| Desenvolvedor e Avaliador | [Pedro Gonçalves](https://github.com/pedronetopgn) |
+| Desenvolvedor e Avaliador | [Vitor Rafael](https://github.com/Mrpinabutter) |
+
+## História planejada para o Sprint
+
+| Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada |
+| :-------------------: | ------------------- | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
+| PB-10	Login | Realizar a autenticação do usuário. | [#5](https://github.com/ES2-UFPI/CookBook/issues/5) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter)  | Não |
+| PB-09	Cadastro | Realizar o cadastro do usuário visitante. | [#7](https://github.com/ES2-UFPI/CookBook/issues/7) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-01	Gestão de Receitas | Implementar criação de receitas do aplicativo. | [#9](https://github.com/ES2-UFPI/CookBook/issues/9) | 13 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-01	Gestão de Receitas | Implementar edição de receitas do aplicativo. | [#10](https://github.com/ES2-UFPI/CookBook/issues/10) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo. | [#11](https://github.com/ES2-UFPI/CookBook/issues/11) | 8 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-15	Integração Contínua | Implementar Integração Contínua no aplicativo. | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-16	Testes | Implementar Testes no aplicativo. | [#16](https://github.com/ES2-UFPI/CookBook/issues/16) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-17	Banco de Dados | Conectar Banco de Dados com o sistema. | [#17](https://github.com/ES2-UFPI/CookBook/issues/17) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-17	Banco de Dados | Subir a API do backend no Heroku. | [#18](https://github.com/ES2-UFPI/CookBook/issues/18) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-18	IA | Implementar IA de busca ao sistema. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 20 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
+
+## Sprint Review
+
+### Planejado
+ - PB-01 Gestão de Receitas
+ - PB-09 Cadastro
+ - PB-10 Login
+ - PB-15 Integração Contínua
+ - PB-16 Testes
+ - PB-17 Banco de Dados
+ - PB-18 IA
+
+### Implementado
+ - 
+
+## Sprint Retrospective
+
+### Problemas
+ - 
+
+### Ações
+ - 
 
