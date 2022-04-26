@@ -109,8 +109,8 @@
 | PB-15	Integração Contínua | Implementar Integração Contínua no aplicativo. | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-16	Testes | Implementar Testes no aplicativo. | [#16](https://github.com/ES2-UFPI/CookBook/issues/16) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-17	Banco de Dados | Conectar Banco de Dados com o sistema. | [#17](https://github.com/ES2-UFPI/CookBook/issues/17) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-17	Banco de Dados | Popular Base da dados com Receitas.  | [#25](https://github.com/ES2-UFPI/CookBook/issues/25) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-17	Banco de Dados | Subir a API do backend no Heroku. | [#18](https://github.com/ES2-UFPI/CookBook/issues/18) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
+| PB-17	Banco de Dados | Popular Base da dados com Receitas.  | [#25](https://github.com/ES2-UFPI/CookBook/issues/25) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-18	IA | Implementar IA de busca ao sistema. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 20 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
 
 ## Sprint Review
