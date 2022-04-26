@@ -84,7 +84,7 @@
 | ------------------- | ------------------- |
 | Data de Início | 14/04/2022 |
 | Data de Término | 03/05/2022 |
-| Total de Pontos | 93 |
+| Total de Pontos | 98 |
 | Duração | 19 dias |
 | Líder | [Vitor Rafael](https://github.com/Mrpinabutter) |
 
@@ -106,6 +106,7 @@
 | PB-01	Gestão de Receitas | Implementar criação de receitas do aplicativo. | [#9](https://github.com/ES2-UFPI/CookBook/issues/9), [#21](https://github.com/ES2-UFPI/CookBook/issues/21) | 13 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-01	Gestão de Receitas | Implementar edição de receitas do aplicativo. | [#10](https://github.com/ES2-UFPI/CookBook/issues/10), [#22](https://github.com/ES2-UFPI/CookBook/issues/22) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo. | [#11](https://github.com/ES2-UFPI/CookBook/issues/11), [#23](https://github.com/ES2-UFPI/CookBook/issues/23) | 8 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-01	Gestão de Receitas | Funcionalidade de avaliar Receitas. | [#26](https://github.com/ES2-UFPI/CookBook/issues/26) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-15	Integração Contínua | Implementar Integração Contínua no aplicativo. | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-16	Testes | Implementar Testes no aplicativo. | [#16](https://github.com/ES2-UFPI/CookBook/issues/16) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-17	Banco de Dados | Conectar Banco de Dados com o sistema. | [#17](https://github.com/ES2-UFPI/CookBook/issues/17) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
