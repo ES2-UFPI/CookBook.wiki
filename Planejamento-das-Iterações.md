@@ -84,7 +84,7 @@
 | ------------------- | ------------------- |
 | Data de Início | 14/04/2022 |
 | Data de Término | 03/05/2022 |
-| Total de Pontos | 98 |
+| Total de Pontos | 103 |
 | Duração | 19 dias |
 | Líder | [Vitor Rafael](https://github.com/Mrpinabutter) |
 
@@ -103,19 +103,20 @@
 | :-------------------: | ------------------- | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 | PB-10	Login | Realizar a autenticação do usuário. | [#5](https://github.com/ES2-UFPI/CookBook/issues/5) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter)  | Sim |
 | PB-09	Cadastro | Realizar o cadastro do usuário visitante. | [#7](https://github.com/ES2-UFPI/CookBook/issues/7) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-01	Gestão de Receitas | Implementar criação de receitas do aplicativo (Back-end). | [#21](https://github.com/ES2-UFPI/CookBook/issues/21) | 5 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-01	Gestão de Receitas | Implementar criação de receitas do aplicativo (Front-end). | [#9](https://github.com/ES2-UFPI/CookBook/issues/9) | 8 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
-| PB-01	Gestão de Receitas | Implementar edição de receitas do aplicativo (Back-end). | [#22](https://github.com/ES2-UFPI/CookBook/issues/22) | 4 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-01	Gestão de Receitas | Implementar edição de receitas do aplicativo (Front-end). | [#10](https://github.com/ES2-UFPI/CookBook/issues/10) | 4 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
-| PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo (Back-end). | [#23](https://github.com/ES2-UFPI/CookBook/issues/23) | 4 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo (Front-end). | [#11](https://github.com/ES2-UFPI/CookBook/issues/11) | 4 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-01	Gestão de Receitas | Implementar criação de receitas do aplicativo (Back-end). | [#21](https://github.com/ES2-UFPI/CookBook/issues/21) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
+| PB-01	Gestão de Receitas | Implementar criação de receitas do aplicativo (Front-end). | [#9](https://github.com/ES2-UFPI/CookBook/issues/9) | 8 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn) | Não |
+| PB-01	Gestão de Receitas | Implementar edição de receitas do aplicativo (Back-end). | [#22](https://github.com/ES2-UFPI/CookBook/issues/22) | 4 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
+| PB-01	Gestão de Receitas | Implementar edição de receitas do aplicativo (Front-end). | [#10](https://github.com/ES2-UFPI/CookBook/issues/10) | 4 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn) | Não |
+| PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo (Back-end). | [#23](https://github.com/ES2-UFPI/CookBook/issues/23) | 4 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
+| PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo (Front-end). | [#11](https://github.com/ES2-UFPI/CookBook/issues/11) | 4 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn) | Não |
 | PB-01	Gestão de Receitas | Funcionalidade de avaliar Receitas. | [#26](https://github.com/ES2-UFPI/CookBook/issues/26) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-15	Integração Contínua | Implementar Integração Contínua no aplicativo. | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
-| PB-16	Testes | Implementar Testes no aplicativo. | [#16](https://github.com/ES2-UFPI/CookBook/issues/16) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-15	Integração Contínua | Implementar Integração Contínua no aplicativo. | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) | 8 | [Pedro Gonçalves](https://github.com/pedronetopgn) | Não |
+| PB-16	Testes | Implementar Testes no aplicativo. | [#16](https://github.com/ES2-UFPI/CookBook/issues/16) | 8 | [Krisna Calixto](https://github.com/kr1sna) | Não |
 | PB-17	Banco de Dados | Conectar Banco de Dados com o sistema. | [#17](https://github.com/ES2-UFPI/CookBook/issues/17) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-17	Banco de Dados | Subir a API do backend no Heroku. | [#18](https://github.com/ES2-UFPI/CookBook/issues/18) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-17	Banco de Dados | Popular Base da dados com Receitas.  | [#25](https://github.com/ES2-UFPI/CookBook/issues/25) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-17	Banco de Dados | Popular Base da dados com Receitas.  | [#25](https://github.com/ES2-UFPI/CookBook/issues/25) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-18	IA | Implementar IA de busca ao sistema. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 20 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
+| PB-06	Receitas relevantes | Criar tela Home. | [#20](https://github.com/ES2-UFPI/CookBook/issues/20) | 5 | [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 
 ## Sprint Review
 
