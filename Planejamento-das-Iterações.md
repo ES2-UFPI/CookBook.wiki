@@ -110,18 +110,28 @@
 | PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo (Back-end). | [#23](https://github.com/ES2-UFPI/CookBook/issues/23) | 4 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-01	Gestão de Receitas | Implementar remoção de receitas do aplicativo (Front-end). | [#11](https://github.com/ES2-UFPI/CookBook/issues/11) | 4 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-01	Gestão de Receitas | Funcionalidade de avaliar Receitas. | [#26](https://github.com/ES2-UFPI/CookBook/issues/26) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-15	Integração Contínua | Implementar Integração Contínua no aplicativo. | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) | 8 | [Pedro Gonçalves](https://github.com/pedronetopgn) | Não |
+| PB-15	Integração Contínua | Implementar Integração Contínua no aplicativo. | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) | 8 | [Pedro Gonçalves](https://github.com/pedronetopgn) | Sim |
 | PB-16	Testes | Implementar Testes no aplicativo. | [#16](https://github.com/ES2-UFPI/CookBook/issues/16) | 8 | [Krisna Calixto](https://github.com/kr1sna) | Não |
 | PB-17	Banco de Dados | Conectar Banco de Dados com o sistema. | [#17](https://github.com/ES2-UFPI/CookBook/issues/17) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-17	Banco de Dados | Subir a API do backend no Heroku. | [#18](https://github.com/ES2-UFPI/CookBook/issues/18) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-17	Banco de Dados | Popular Base da dados com Receitas.  | [#25](https://github.com/ES2-UFPI/CookBook/issues/25), [#31](https://github.com/ES2-UFPI/CookBook/issues/31), [#32](https://github.com/ES2-UFPI/CookBook/issues/32) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
+| PB-17	Banco de Dados | Popular Base da dados com Receitas.  | [#25](https://github.com/ES2-UFPI/CookBook/issues/25), [#31](https://github.com/ES2-UFPI/CookBook/issues/31), [#32](https://github.com/ES2-UFPI/CookBook/issues/32) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-18	IA | Implementar IA de busca ao sistema. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 20 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
 | PB-06	Receitas relevantes | Criar tela Home. | [#20](https://github.com/ES2-UFPI/CookBook/issues/20) | 5 | [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
+
+## Avaliação do desempenho
+
+| Membro | Desempenho | Avaliação |
+| ------------------- | :-------------------: | ------------------- |
+| [Gabriel Menezes](https://github.com/gmoreiraa) | 1 | Participou ativamente do desenvolvimento |
+| [Krisna Calixto](https://github.com/kr1sna) | 1 | Participou ativamente do desenvolvimento |
+| [Pedro Gonçalves](https://github.com/pedronetopgn) | 1 | Participou ativamente do desenvolvimento |
+| [Vitor Rafael](https://github.com/Mrpinabutter) | 1 | Participou ativamente do desenvolvimento |
 
 ## Sprint Review
 
 ### Planejado
  - PB-01 Gestão de Receitas
+ - PB-06 Receitas relevantes
  - PB-09 Cadastro
  - PB-10 Login
  - PB-15 Integração Contínua
@@ -130,13 +140,22 @@
  - PB-18 IA
 
 ### Implementado
- - 
+ - PB-01 Gestão de Receitas: Implementar criação, edição e remoção de receitas (Back-end). Funcionalidade de avaliar Receitas. 
+ - PB-06 Receitas relevantes: Criar tela Home.
+ - PB-09 Cadastro: Realizar o cadastro do usuário.
+ - PB-10 Login: Realizar a autenticação do usuário.
+ - PB-15 Integração Contínua: Implementar Integração Contínua.
+ - PB-17 Banco de Dados: Conectar Banco de Dados com o sistema. Subir a API do backend no Heroku. Popular Base da dados com Receitas.
 
 ## Sprint Retrospective
 
 ### Problemas
- - 
+ - Problemas de inexperiência com as tecnologias;
+ - Poucos métodos eficazes para cadastrar receitas no banco de dados;
+ - Má gestão do tempo;
 
 ### Ações
- - 
+ - Dividir e acelerar mais o processo de desenvolvimento;
+ - Conseguir adicionar mais receitas ao aplicativo;
+ - Encontrar formas para realizar pesquisa e sugestão inteligente das receitas; 
 
