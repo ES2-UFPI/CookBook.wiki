@@ -115,7 +115,7 @@
 | PB-17	Banco de Dados | Conectar Banco de Dados com o sistema. | [#17](https://github.com/ES2-UFPI/CookBook/issues/17) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-17	Banco de Dados | Subir a API do backend no Heroku. | [#18](https://github.com/ES2-UFPI/CookBook/issues/18) | 5 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-17	Banco de Dados | Popular Base da dados com Receitas.  | [#25](https://github.com/ES2-UFPI/CookBook/issues/25), [#31](https://github.com/ES2-UFPI/CookBook/issues/31), [#32](https://github.com/ES2-UFPI/CookBook/issues/32) | 8 | [Gabriel Menezes](https://github.com/gmoreiraa), [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
-| PB-18	IA | Implementar IA de busca ao sistema. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 15 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
+| PB-18	IA | Implementar IA de sugestão de receitas ao usuário no sistema. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 15 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
 | PB-06	Receitas relevantes | Criar tela Home. | [#20](https://github.com/ES2-UFPI/CookBook/issues/20) | 5 | [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-01	Gestão de Receitas | Implementar Visualização de Receitas. | [#8](https://github.com/ES2-UFPI/CookBook/issues/8) | 5 | [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 
