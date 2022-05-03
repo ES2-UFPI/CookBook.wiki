@@ -159,3 +159,11 @@
  - Conseguir adicionar mais receitas ao aplicativo;
  - Encontrar formas para realizar pesquisa e sugestão inteligente das receitas; 
 
+## Quadro de indícios de Desenvolvimento
+
+| Membro | Issue |
+| ------------------- | :-------------------: | ------------------- |
+| [Gabriel Menezes](https://github.com/gmoreiraa) | [#18](https://github.com/ES2-UFPI/CookBook/issues/18), [#21](https://github.com/ES2-UFPI/CookBook/issues/21) |
+| [Krisna Calixto](https://github.com/kr1sna) | [#25](https://github.com/ES2-UFPI/CookBook/issues/25) |
+| [Pedro Gonçalves](https://github.com/pedronetopgn) | [#15](https://github.com/ES2-UFPI/CookBook/issues/15) |
+| [Vitor Rafael](https://github.com/Mrpinabutter) | [#20](https://github.com/ES2-UFPI/CookBook/issues/20), [#31](https://github.com/ES2-UFPI/CookBook/issues/31), [#32](https://github.com/ES2-UFPI/CookBook/issues/32) |
