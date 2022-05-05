@@ -168,7 +168,7 @@
 | ------------------- | ------------------- |
 | Data de Início | 05/05/2022 |
 | Data de Término | 12/05/2022 |
-| Total de Pontos | 65 |
+| Total de Pontos | 57 |
 | Duração | 7 dias |
 | Líder | [Gabriel Menezes](https://github.com/gmoreiraa) |
 
@@ -197,7 +197,6 @@
 | PB-07	Comentar receita | Comentários na Receita (Front-End). | [#44](https://github.com/ES2-UFPI/CookBook/issues/44) | 3 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-08	Avaliar Receita | Avaliar Receita (Back-End). | [#41](https://github.com/ES2-UFPI/CookBook/issues/41) | 3 | [Gabriel Menezes](https://github.com/gmoreiraa), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
 | PB-08	Avaliar Receita | Avaliar Receita (Front-End). | [#42](https://github.com/ES2-UFPI/CookBook/issues/42) | 3 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Não |
-| PB-16	Testes | Implementar Testes no aplicativo. | [#16](https://github.com/ES2-UFPI/CookBook/issues/16) | 8 | [Krisna Calixto](https://github.com/kr1sna) | Não |
 | PB-06 Receitas relevantes e PB-18 IA | Criar IA para sugerir receitas de acordo com o usuário. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 13 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
 
 ## Sprint Review
@@ -209,7 +208,6 @@
  - PB-06 Receitas relevantes
  - PB-07 Comentar receita
  - PB-08 Avaliar Receita
- - PB-16 Testes
  - PB-18 IA
 
 ### Implementado
