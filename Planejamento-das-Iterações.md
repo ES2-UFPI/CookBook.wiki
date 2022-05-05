@@ -168,8 +168,8 @@
 | ------------------- | ------------------- |
 | Data de Início | 05/05/2022 |
 | Data de Término | 12/05/2022 |
-| Total de Pontos | - |
-| Duração | 07 dias |
+| Total de Pontos | 65 |
+| Duração | 7 dias |
 | Líder | [Gabriel Menezes](https://github.com/gmoreiraa) |
 
 ## Papéis
