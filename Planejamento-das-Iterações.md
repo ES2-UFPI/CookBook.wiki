@@ -6,6 +6,7 @@
 | ------------------- | ------------------- | ------------------- | ------------------- |
 | 24/03/2022 | 0.1 | Sprint 1 Planejamento | [Pedro Gonçalves](https://github.com/pedronetopgn) |
 | 13/04/2022 | 0.2 | Sprint 2 Planejamento | [Vitor Rafael](https://github.com/Mrpinabutter) |
+| 05/05/2022 | 0.3 | Sprint 3 Planejamento | [Gabriel Menezes](https://github.com/gmoreiraa) |
 
 # 1ª Iteração 
 
