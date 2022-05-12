@@ -200,6 +200,15 @@
 | PB-08	Avaliar Receita | Avaliar Receita (Front-End). | [#42](https://github.com/ES2-UFPI/CookBook/issues/42) | 3 | [Krisna Calixto](https://github.com/kr1sna), [Pedro Gonçalves](https://github.com/pedronetopgn), [Vitor Rafael](https://github.com/Mrpinabutter) | Sim |
 | PB-06 Receitas relevantes e PB-18 IA | Criar IA para sugerir receitas de acordo com o usuário. | [#19](https://github.com/ES2-UFPI/CookBook/issues/19) | 13 | [Gabriel Menezes](https://github.com/gmoreiraa) | Não |
 
+## Avaliação do desempenho
+
+| Membro | Desempenho | Avaliação |
+| ------------------- | :-------------------: | ------------------- |
+| [Gabriel Menezes](https://github.com/gmoreiraa) | 1 | Participou ativamente do desenvolvimento |
+| [Krisna Calixto](https://github.com/kr1sna) | 1 | Participou ativamente do desenvolvimento |
+| [Pedro Gonçalves](https://github.com/pedronetopgn) | 1 | Participou ativamente do desenvolvimento |
+| [Vitor Rafael](https://github.com/Mrpinabutter) | 1 | Participou ativamente do desenvolvimento |
+
 ## Sprint Review
 
 ### Planejado
@@ -212,5 +221,15 @@
  - PB-18 IA
 
 ### Implementado
- - 
+ - PB-01 Gestão de Receitas:Implementar criação de receitas do aplicativo (Front-end).
+ - PB-02 Buscar receitas: Busca de receitas (Back-End). Busca de receitas (Front-End).
+ - PB-04 Listar receitas de chefs: Listar Receitas cadastradas pelo usuário.
+ - PB-06 Receitas relevantes: Mecanismo de Receitas no top treding do aplicativo. Receitas sugeridas para o Usuário (Front-End).
+ - PB-07 Comentar receita: Comentários na Receita (Back-End). Comentários na Receita (Front-End).
+ - PB-08 Avaliar Receita: Avaliar Receita (Back-End). Avaliar Receita (Front-End).
 
+## Sprint Retrospective
+
+### Problemas
+ - Atividades acumuladas;
+ - Dificuldade técnica da IA;
